@@ -1,12 +1,55 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Page Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rational Functions 1/x</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 </head>
-<body>
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
-<iframe src="https://www.desmos.com/calculator/ozeahyjrg8?embed" width="500" height="500" style="border: 1px solid #ccc" frameborder=0></iframe>
+<body class="w3-light-grey">
+
+  <!-- Main Header -->
+  <header class="w3-container w3-blue w3-center w3-padding-64">
+    <h1 class="w3-xxxlarge">Rational Functions 1/x</h1>
+    <h2 class="w3-xlarge">Rational Function</h2>
+  </header>
+
+  <!-- Graph Section -->
+  <div class="w3-container w3-center w3-padding-32">
+    <div class="w3-content" style="max-width:800px">
+      <div class="w3-responsive w3-card w3-white w3-padding">
+        <iframe 
+          src="https://www.desmos.com/calculator/m0dnnob518?embed" 
+          style="width:100%; height:500px; border:1px solid #ccc;" 
+          frameborder="0">
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Transformations Section -->
+  <div class="w3-container w3-padding-32">
+    <h3 class="w3-text-blue">Transformations</h3>
+    <p>
+      The parent function is y = 1/x, which is a basic rational function with a hyperbola consisting of two branches located in the first and third quadrants. When modeling a roller coaster in a background image using the parent function y = 1/x, it was clear that the shape of the ride's height variation was quite steep. To better match the sharp changes in the ride's shape, a vertical scaling transformation was applied. The parent function was multiplied by 60, resulting in the function y = 60/x. This vertical scaling increases the steepness of the hyperbola. The vertical asymptote remains at x = 0 and the horizontal asymptote at y = 0, as no horizontal or vertical shifts were added. This transformation was essential because the roller coaster's height changes rapidly with its position, and the steeper y = 60/x function accurately reflects such a relationship.
+    </p >
+  </div>
+
+  <!-- Domain and Range Section -->
+  <div class="w3-container w3-padding-32">
+    <h3 class="w3-text-blue">Domain and Range</h3>
+    <p>
+      The domain of the function y = 60/x is all real numbers except x = 0, which can be written in interval notation as (-∞, 0) ∪ (0, ∞). This is because when x = 0, the denominator becomes zero, and division by zero is undefined. On the graph, this means there are no points with an x-coordinate of 0, meaning the ride cannot exist at a position directly over or under the vertical axis. 
+
+      The range of the function y = 60/x is also all real numbers except y = 0, written as (-∞, 0) ∪ (0, ∞). Since the numerator is a non-zero constant (60), the function's output can never be zero. This means the ride's height (y) can never truly reach zero according to this model, which aligns with the fact that the ride maintains a minimum height above ground.
+    </p >
+  </div>
+
+  <!-- Footer -->
+  <footer class="w3-container w3-blue w3-center w3-padding-16">
+    <p>© 2025 Rational Functions Learning Page</p >
+  </footer>
+
 </body>
 </html>
